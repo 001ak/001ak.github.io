@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aman Kumar · Software Engineer, Backend &amp; DevOps</title>
+  <meta name="description" content="Software Engineer at Citi in Pune. Low-latency Java services for equities trading, and the CI/CD and deployment tooling that ships them.">
+  <meta name="author" content="Aman Kumar">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://001ak.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Open Graph / social previews. If the site is not at https://001ak.github.io/, update these URLs (see README). -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Aman Kumar">
+  <meta property="og:title" content="Aman Kumar · Software Engineer, Backend &amp; DevOps">
+  <meta property="og:description" content="Low-latency Java services for equities trading, and the CI/CD and deployment tooling that ships them.">
+  <meta property="og:url" content="https://001ak.github.io/">
+  <meta property="og:image" content="https://001ak.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aman Kumar, Software Engineer, backend and DevOps">
+  <meta property="og:locale" content="en_IN">
+  <meta property="profile:first_name" content="Aman">
+  <meta property="profile:last_name" content="Kumar">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aman Kumar · Software Engineer, Backend &amp; DevOps">
+  <meta name="twitter:description" content="Low-latency Java services for equities trading, and the CI/CD and deployment tooling that ships them.">
+  <meta name="twitter:image" content="https://001ak.github.io/assets/og-image.png">
+
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aman Kumar",
+    "jobTitle": "Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "Citi" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Visvesvaraya National Institute of Technology, Nagpur" },
+    "email": "mailto:maurya001aman@gmail.com",
+    "url": "https://001ak.github.io/",
+    "sameAs": [
+      "https://www.linkedin.com/in/aman-kumar-3b917a210/",
+      "https://github.com/001ak"
+    ],
+    "knowsAbout": ["Java", "Spring Boot", "Low-latency systems", "CI/CD", "Tekton", "Kubernetes", "OpenShift", "Helm", "Ansible", "Kafka", "Redis", "PostgreSQL", "Model Context Protocol"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="22" height="22" focusable="false">
+            <path d="M20 19 44 32M20 45 44 32" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <circle cx="20" cy="19" r="7.5" fill="currentColor"/>
+            <circle cx="20" cy="45" r="7.5" fill="currentColor"/>
+            <circle cx="44" cy="32" r="8.5" class="brand-mark-accent"/>
+          </svg>
+        </span>
+        <span class="brand-name">Aman Kumar</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Dark theme" title="Toggle dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="menu-line menu-line-1" d="M4 7h16"/><path class="menu-line menu-line-2" d="M4 12h16"/><path class="menu-line menu-line-3" d="M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ───────────────────────── Hero ───────────────────────── -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Pune, India</p>
+          <h1 id="hero-title">Aman Kumar</h1>
+          <p class="hero-role">Software Engineer <span class="sep" aria-hidden="true">/</span> Backend &amp; DevOps</p>
+          <p class="hero-pitch">I build low-latency Java services for equities trading at Citi, and the CI/CD and deployment tooling that ships them.</p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="assets/Aman_Kumar_Backend_SDE2_Resume.pdf" download>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Backend resume <span class="btn-tag">PDF</span>
+            </a>
+            <a class="btn btn-secondary" href="assets/Aman_Kumar_DevOps_Resume.pdf" download>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              DevOps resume <span class="btn-tag">PDF</span>
+            </a>
+          </div>
+
+          <ul class="social" aria-label="Contact links">
+            <li>
+              <a href="mailto:maurya001aman@gmail.com">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                Email
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/aman-kumar-3b917a210/" target="_blank" rel="me noopener">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 2H3.55C2.7 2 2 2.7 2 3.55v16.9C2 21.3 2.7 22 3.55 22h16.9c.85 0 1.55-.7 1.55-1.55V3.55C22 2.7 21.3 2 20.45 2ZM8.06 19.03H5.13V9.5h2.93v9.53ZM6.6 8.2a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4Zm12.43 10.83H16.1v-4.63c0-1.1-.02-2.53-1.54-2.53-1.55 0-1.78 1.2-1.78 2.45v4.71H9.85V9.5h2.81v1.3h.04c.39-.74 1.35-1.52 2.78-1.52 2.97 0 3.52 1.96 3.52 4.5v5.25Z"/></svg>
+                LinkedIn<span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/001ak" target="_blank" rel="me noopener">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-1.97c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                GitHub<span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Build-graph illustration: how the build manager orders builds and stops downstream work after a failure. -->
+        <figure class="pipeline" data-pipeline aria-labelledby="pipeline-caption">
+          <div class="pipeline-bar" aria-hidden="true">
+            <span class="pipeline-title">
+              <svg viewBox="0 0 24 24" width="15" height="15" focusable="false"><circle cx="6" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.3 7.2 15.7 11M8.3 16.8l7.4-3.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              build graph <span class="muted">· demo</span>
+            </span>
+            <span class="status" data-status data-state="done">finished</span>
+          </div>
+
+          <div class="pipeline-graph" aria-hidden="true">
+            <svg viewBox="0 0 416 222" focusable="false">
+              <g class="edges">
+                <path class="edge is-done"    data-edge="1-3" d="M76 60C97 60 97 36 118 36"/>
+                <path class="edge is-done"    data-edge="1-4" d="M76 60C97 60 97 111 118 111"/>
+                <path class="edge is-done"    data-edge="2-4" d="M76 162C97 162 97 111 118 111"/>
+                <path class="edge is-done"    data-edge="2-5" d="M76 162C97 162 97 186 118 186"/>
+                <path class="edge is-done"    data-edge="3-6" d="M186 36C207 36 207 73 228 73"/>
+                <path class="edge is-done"    data-edge="4-6" d="M186 111C207 111 207 73 228 73"/>
+                <path class="edge is-done"    data-edge="4-7" d="M186 111C207 111 207 149 228 149"/>
+                <path class="edge is-blocked" data-edge="5-7" d="M186 186C207 186 207 149 228 149"/>
+                <path class="edge is-done"    data-edge="6-8" d="M296 73C317 73 317 111 338 111"/>
+                <path class="edge is-skipped" data-edge="7-8" d="M296 149C317 149 317 111 338 111"/>
+              </g>
+              <g class="nodes">
+                <g class="node is-ok"      data-node="1" transform="translate(42 60)"><rect x="-34" y="-14" width="68" height="28" rx="14"/><text dy=".35em">repo-01</text></g>
+                <g class="node is-ok"      data-node="2" transform="translate(42 162)"><rect x="-34" y="-14" width="68" height="28" rx="14"/><text dy=".35em">repo-02</text></g>
+                <g class="node is-ok"      data-node="3" transform="translate(152 36)"><rect x="-34" y="-14" width="68" height="28" rx="14"/><text dy=".35em">repo-03</text></g>
+                <g class="node is-ok"      data-node="4" transform="translate(152 111)"><rect x="-34" y="-14" width="68" height="28" rx="14"/><text dy=".35em">repo-04</text></g>
+                <g class="node is-failed"  data-node="5" transform="translate(152 186)"><rect x="-34" y="-14" width="68" height="28" rx="14"/><text dy=".35em">repo-05</text></g>
+                <g class="node is-ok"      data-node="6" transform="translate(262 73)"><rect x="-34" y="-14" width="68" height="28" rx="14"/><text dy=".35em">repo-06</text></g>
+                <g class="node is-skipped" data-node="7" transform="translate(262 149)"><rect x="-34" y="-14" width="68" height="28" rx="14"/><text dy=".35em">repo-07</text></g>
+                <g class="node is-skipped" data-node="8" transform="translate(372 111)"><rect x="-34" y="-14" width="68" height="28" rx="14"/><text dy=".35em">repo-08</text></g>
+              </g>
+            </svg>
+            <ul class="legend">
+              <li><span class="swatch swatch-ok"></span>built</li>
+              <li><span class="swatch swatch-failed"></span>failed</li>
+              <li><span class="swatch swatch-skipped"></span>skipped</li>
+            </ul>
+          </div>
+
+          <ol class="pipeline-log" aria-hidden="true">
+            <li data-log><span class="k">webhook</span><span>push received, 8 repos queued</span></li>
+            <li data-log><span class="k">build</span><span>level by level, in dependency order</span></li>
+            <li data-log><span class="k k-fail">fail</span><span>repo-05 · skipping repo-07, repo-08</span></li>
+            <li data-log><span class="k">done</span><span>5 built · 1 failed · 2 skipped</span></li>
+          </ol>
+
+          <figcaption class="pipeline-foot">
+            <span id="pipeline-caption">The idea behind the build manager I designed at work: repos build in dependency order, and one failure stops everything downstream of it.</span>
+            <button class="replay" type="button" data-replay hidden>
+              <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Replay<span class="sr-only"> the build graph animation</span>
+            </button>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="container">
+        <ul class="stats reveal" aria-label="Highlights">
+          <li class="stat">
+            <span class="stat-value">40%</span>
+            <span class="stat-label">less CI time after the dependency-aware build manager I designed</span>
+          </li>
+          <li class="stat">
+            <span class="stat-value">3</span>
+            <span class="stat-label">platform migrations led: Jenkins to Tekton, UrbanCode to Harness, Bitbucket to GitHub</span>
+          </li>
+          <li class="stat">
+            <span class="stat-value">100+</span>
+            <span class="stat-label">engineers use the MCP server I built for GitHub Copilot</span>
+          </li>
+          <li class="stat">
+            <span class="stat-value">70&ndash;80%</span>
+            <span class="stat-label">Copilot first-answer accuracy on internal frameworks, up from 20&ndash;30%</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── About ───────────────────────── -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index" aria-hidden="true">01</span>
+          <h2 id="about-title">About</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead">I'm a Software Engineer on Citi's equities trading technology team in Pune. I joined full time in July 2024, a year after interning there.</p>
+            <p>My work has two halves. On the backend I write low-latency Java services with Spring Boot, FIX and Chronicle Queue for real-time order flow. On the platform side I run CI/CD, releases and deployments for a 19-repo Java trading platform, and I led its moves from Jenkins to Tekton, UrbanCode to Harness and Ansible, and Bitbucket to GitHub.</p>
+            <p>I also build tools for other engineers. The build manager I designed cut our CI time by 40%, and the MCP server I built gives GitHub Copilot real context on our internal frameworks. I use Copilot and Devin every day for repetitive changes across repos, and I review every PR myself.</p>
+            <p>On my own time I build distributed systems projects, like a canary deployment platform and an airport ride-sharing backend.</p>
+          </div>
+
+          <ul class="focus-list">
+            <li class="focus reveal">
+              <h3>
+                <span class="focus-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" focusable="false"><rect x="3.5" y="4" width="17" height="6.5" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3.5" y="13.5" width="17" height="6.5" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 7.25h.01M7 16.75h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+                </span>
+                Backend
+              </h3>
+              <p>Low-latency Java microservices for real-time equities order flow, and distributed systems in my own projects.</p>
+              <ul class="tags" aria-label="Backend tools">
+                <li>Java</li><li>Spring Boot</li><li>FIX</li><li>Chronicle Queue</li><li>Kafka</li><li>Redis</li><li>PostgreSQL</li>
+              </ul>
+            </li>
+            <li class="focus reveal">
+              <h3>
+                <span class="focus-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" focusable="false"><circle cx="5" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="19" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.2 12h2.6M14.2 12h2.6" stroke="currentColor" stroke-width="1.8"/></svg>
+                </span>
+                DevOps &amp; platform
+              </h3>
+              <p>CI/CD, releases and deployments for a 19-repo trading platform, on Tekton, Harness, Ansible and OpenShift.</p>
+              <ul class="tags" aria-label="DevOps tools">
+                <li>Tekton</li><li>Harness</li><li>Ansible</li><li>OpenShift</li><li>Helm</li><li>Docker</li><li>GitHub Enterprise</li>
+              </ul>
+            </li>
+            <li class="focus reveal">
+              <h3>
+                <span class="focus-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" focusable="false"><path d="M12 3.5 13.9 9l5.6 1.9-5.6 1.9L12 18.5l-1.9-5.7-5.6-1.9L10.1 9 12 3.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M18.5 16.5v4M16.5 18.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+                Developer tooling
+              </h3>
+              <p>An MCP server that gives GitHub Copilot context on internal frameworks, used by 100+ engineers.</p>
+              <ul class="tags" aria-label="Developer tooling">
+                <li>MCP</li><li>Lucene</li><li>JavaParser</li><li>Tree-sitter</li><li>Copilot</li><li>Devin</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Experience ───────────────────────── -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index" aria-hidden="true">02</span>
+          <h2 id="experience-title">Experience</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="role is-current reveal">
+            <div class="role-meta">
+              <p class="role-dates"><time datetime="2024-07">Jul 2024</time> – Present</p>
+              <p class="role-place">Pune</p>
+            </div>
+            <div class="role-body">
+              <h3>Software Engineer</h3>
+              <p class="role-org">Citi India <span aria-hidden="true">·</span> Equities Trading Technology</p>
+              <p class="role-intro">I work on order management for equities trading and run the build, release and deployment setup for our 19-repo Java trading platform.</p>
+
+              <div class="role-group">
+                <h4>Trading systems</h4>
+                <ul>
+                  <li>Write low-latency Java microservices with Spring Boot and the FIX protocol for real-time equities order flow. Chronicle Queue keeps high-volume message streams persisted off-heap during peak market volatility.</li>
+                </ul>
+              </div>
+
+              <div class="role-group">
+                <h4>Builds and CI/CD</h4>
+                <ul>
+                  <li>Designed and built a Spring Boot build manager that builds 17 microservice repos in dependency order using a JGraphT graph. It starts from GitHub webhooks and stops downstream builds when one fails. CI time dropped by <strong>40%</strong>, and <strong>50+ engineers</strong> use it every day.</li>
+                  <li>Led the move of <strong>19 Gradle repos</strong> from Jenkins to Tekton on the internal enterprise CI/CD platform, from planning to rollout. Rewrote the shared Gradle logic for branch detection and versioning, and used Devin to open the per-repo pipeline PRs in parallel.</li>
+                  <li>Fixed failures that only showed up on Tekton, such as tests writing 22&nbsp;GB of Chronicle files (now 120&nbsp;MB). Removed plaintext credentials and added SonarQube, Snyk, Checkmarx and Renovate to every pipeline.</li>
+                </ul>
+              </div>
+
+              <div class="role-group">
+                <h4>Deployments and releases</h4>
+                <ul>
+                  <li>Moved deployments from IBM UrbanCode Deploy to Harness and Ansible. The playbooks and roles pull releases from JFrog Artifactory, install them and check that the new version is live.</li>
+                  <li>Deployed the build manager on OpenShift with Docker, a Helm chart (probes, PVC, per-environment values) and a Tekton pipeline that builds the image and publishes the chart.</li>
+                  <li>Moved the team from Bitbucket to GitHub Enterprise and automated release chores through the GitHub and Jira APIs: release branch cuts, cascade merges, Jira QA checks and release notes.</li>
+                </ul>
+              </div>
+
+              <div class="role-group">
+                <h4>Developer tooling and AI</h4>
+                <ul>
+                  <li>Built an MCP server that gives GitHub Copilot context on our internal frameworks. It parses repos with JavaParser and Tree-sitter into an in-memory code graph (JGraphT, SQLite), then finds answers through graph traversal, call-graph analysis, usage-based ranking and Lucene search.</li>
+                  <li>On a 35-question internal certification test, Copilot's first-answer accuracy went from 20–30% to <strong>70–80%</strong> with about 40% fewer tokens. <strong>100+ engineers</strong> use it, and new joiners lean on it during onboarding instead of waiting on senior engineers for knowledge-transfer sessions. I'm now adding RAG and vector search.</li>
+                  <li>Use GitHub Copilot and Devin every day for repetitive changes across repos (pipeline YAML, Gradle, Ansible, Helm) and review each PR myself. That is how the migrations shipped alongside the build manager.</li>
+                </ul>
+              </div>
+
+              <ul class="tags role-tags" aria-label="Tools used in this role">
+                <li>Java</li><li>Spring Boot</li><li>FIX</li><li>Chronicle Queue</li><li>Tekton</li><li>Harness</li><li>Ansible</li><li>OpenShift</li><li>Helm</li><li>GitHub Enterprise</li><li>MCP</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role reveal">
+            <div class="role-meta">
+              <p class="role-dates"><time datetime="2023-05">May 2023</time> – <time datetime="2023-07">Jul 2023</time></p>
+              <p class="role-place">Pune</p>
+            </div>
+            <div class="role-body">
+              <h3>Technology Analyst Intern</h3>
+              <p class="role-org">Citi India</p>
+              <ul class="role-list">
+                <li>Built latency calculation components in a client connectivity order management microservice (Spring Boot). Used Chronicle, Solace MQ and FIX for high-throughput messaging, with audit logging in MongoDB.</li>
+              </ul>
+              <ul class="tags role-tags" aria-label="Tools used in this role">
+                <li>Spring Boot</li><li>Chronicle</li><li>Solace MQ</li><li>FIX</li><li>MongoDB</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Projects ───────────────────────── -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index" aria-hidden="true">03</span>
+          <h2 id="projects-title">Projects</h2>
+        </header>
+
+        <article class="project reveal" aria-labelledby="statecraft-title">
+          <div class="project-main">
+            <p class="project-kicker">Personal project</p>
+            <h3 id="statecraft-title">StateCraft</h3>
+            <p class="project-sub">Zero-downtime canary deployment platform</p>
+            <p>A canary platform that moves traffic in steps and rolls back on its own when P99 latency or 5xx errors break the SLO.</p>
+
+            <ol class="ramp" aria-label="Traffic steps">
+              <li>5%</li><li>25%</li><li>50%</li><li>100%</li>
+            </ol>
+
+            <ul class="project-points">
+              <li>A sticky weighted router on Spring Cloud Gateway applies weight changes in 5&nbsp;ms (p50). Redis Lua scripts version every update so stale ones are ignored.</li>
+              <li>Per-deployment locks with fencing tokens replace a single global leader, so a paused node can't write stale state to PostgreSQL or Redis. Idempotency keys stop failover retries from repeating a rollback.</li>
+              <li>Expand/contract schema migrations hold destructive DDL until full rollout, and a transactional outbox feeds idempotent Kafka consumers.</li>
+            </ul>
+          </div>
+
+          <div class="project-aside">
+            <dl class="metrics">
+              <div class="metric"><dt>Canary with 5xx errors</dt><dd>0% traffic <span>within two 10-second checks</span></dd></div>
+              <div class="metric"><dt>Weight change</dt><dd>5&nbsp;ms <span>p50</span></dd></div>
+              <div class="metric"><dt>Dropped requests</dt><dd>0 / 6,000 <span>across 12 traffic shifts</span></dd></div>
+              <div class="metric"><dt>Column rename</dt><dd>0 failed <span>requests during the rollout</span></dd></div>
+            </dl>
+            <ul class="tags" aria-label="StateCraft stack">
+              <li>Java 21</li><li>Spring Boot</li><li>Spring Cloud Gateway</li><li>Redis</li><li>PostgreSQL</li><li>Kafka</li><li>Prometheus</li><li>Testcontainers</li><li>k6</li>
+            </ul>
+            <p class="project-note">
+              <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              Private repository
+            </p>
+          </div>
+        </article>
+
+        <article class="project reveal" aria-labelledby="aerosync-title">
+          <div class="project-main">
+            <p class="project-kicker">Personal project</p>
+            <h3 id="aerosync-title">AeroSync Engine</h3>
+            <p class="project-sub">Airport ride-sharing SaaS</p>
+            <p>An airport ride-sharing platform that matches riders on route, luggage space and detour limits, and only confirms a ride when both sides accept.</p>
+            <ul class="project-points">
+              <li>Double-opt-in matching built on Redis distributed locks handles 500+ simultaneous ride acceptances without state conflicts or deadlocks.</li>
+              <li>Geospatial matching on PostGIS with GIST indexes checks route overlap, luggage space and detour limits in real time, with match queries under 50&nbsp;ms.</li>
+            </ul>
+          </div>
+
+          <div class="project-aside">
+            <dl class="metrics">
+              <div class="metric"><dt>Concurrent acceptances</dt><dd>500+ <span>without conflicts or deadlocks</span></dd></div>
+              <div class="metric"><dt>Match query</dt><dd>&lt;50&nbsp;ms <span>with PostGIS GIST indexes</span></dd></div>
+            </dl>
+            <ul class="tags" aria-label="AeroSync Engine stack">
+              <li>Java</li><li>PostGIS</li><li>Redis</li><li>RabbitMQ</li><li>WebSockets</li>
+            </ul>
+            <p class="project-links">
+              <a class="link-arrow" href="https://github.com/001ak/aerosync-engine" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-1.97c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                View code on GitHub<span class="sr-only"> (opens in a new tab)</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Skills ───────────────────────── -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index" aria-hidden="true">04</span>
+          <h2 id="skills-title">Skills</h2>
+        </header>
+
+        <div class="skills-grid">
+          <section class="skill-group reveal" aria-labelledby="sk-lang">
+            <h3 id="sk-lang">Languages</h3>
+            <ul class="tags"><li>Java</li><li>SQL</li><li>Bash</li><li>Python</li><li>Groovy</li><li>C++</li><li>YAML</li></ul>
+          </section>
+          <section class="skill-group reveal" aria-labelledby="sk-backend">
+            <h3 id="sk-backend">Backend frameworks</h3>
+            <ul class="tags"><li>Spring Boot</li><li>Spring Cloud</li><li>Spring Cloud Gateway</li><li>REST APIs</li></ul>
+          </section>
+          <section class="skill-group reveal" aria-labelledby="sk-msg">
+            <h3 id="sk-msg">Messaging &amp; real-time</h3>
+            <ul class="tags"><li>Kafka</li><li>RabbitMQ</li><li>Solace MQ</li><li>WebSockets</li><li>FIX Protocol</li><li>Chronicle</li></ul>
+          </section>
+          <section class="skill-group reveal" aria-labelledby="sk-db">
+            <h3 id="sk-db">Databases</h3>
+            <ul class="tags"><li>PostgreSQL</li><li>PostGIS</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>SQLite</li><li>Flyway</li></ul>
+          </section>
+          <section class="skill-group reveal" aria-labelledby="sk-cicd">
+            <h3 id="sk-cicd">CI/CD &amp; release</h3>
+            <ul class="tags"><li>Tekton</li><li>Jenkins</li><li>Harness</li><li>IBM UrbanCode Deploy</li><li>GitHub Enterprise</li><li>Canary releases</li><li>Release engineering</li></ul>
+          </section>
+          <section class="skill-group reveal" aria-labelledby="sk-infra">
+            <h3 id="sk-infra">Infrastructure &amp; build</h3>
+            <ul class="tags"><li>Docker</li><li>Kubernetes</li><li>OpenShift</li><li>Helm</li><li>Ansible</li><li>Gradle</li><li>Maven</li><li>JFrog Artifactory</li></ul>
+          </section>
+          <section class="skill-group reveal" aria-labelledby="sk-quality">
+            <h3 id="sk-quality">Quality &amp; monitoring</h3>
+            <ul class="tags"><li>SonarQube</li><li>Snyk</li><li>Checkmarx</li><li>Renovate</li><li>Prometheus</li><li>k6</li><li>Testcontainers</li></ul>
+          </section>
+          <section class="skill-group reveal" aria-labelledby="sk-ai">
+            <h3 id="sk-ai">AI &amp; retrieval</h3>
+            <ul class="tags"><li>GitHub Copilot</li><li>Devin</li><li>MCP</li><li>RAG</li><li>Vector databases</li><li>Apache Lucene</li></ul>
+          </section>
+          <section class="skill-group reveal" aria-labelledby="sk-tools">
+            <h3 id="sk-tools">Tools</h3>
+            <ul class="tags"><li>Git</li><li>Bitbucket</li><li>Jira</li><li>Linux</li></ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Education & awards ───────────────────────── -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index" aria-hidden="true">05</span>
+          <h2 id="education-title">Education &amp; awards</h2>
+        </header>
+
+        <div class="edu-grid">
+          <article class="card reveal" aria-labelledby="edu-vnit">
+            <p class="card-kicker"><time datetime="2020">2020</time> – <time datetime="2024">2024</time></p>
+            <h3 id="edu-vnit">Visvesvaraya National Institute of Technology (VNIT), Nagpur</h3>
+            <p>B.Tech in Computer Science &amp; Engineering</p>
+            <p class="card-figure">CGPA 8.07 <span>/ 10</span></p>
+            <ul class="awards edu-activities">
+              <li>
+                <span class="award-badge award-role" aria-hidden="true"></span>
+                <span><strong>Core Coordinator</strong>, AXIS Technical Fest at VNIT</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card reveal" aria-labelledby="awards-title">
+            <p class="card-kicker">Recognition</p>
+            <h3 id="awards-title">Awards</h3>
+            <ul class="awards">
+              <li>
+                <span class="award-badge award-silver" aria-hidden="true"></span>
+                <span><strong>Silver Winner</strong>, FINOS Hackathon powered by Citi</span>
+              </li>
+              <li>
+                <span class="award-badge award-gold" aria-hidden="true"></span>
+                <span><strong>Gold Award</strong>, Citi Rewards &amp; Recognition, for exceptional delivery and team impact</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Contact ───────────────────────── -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index" aria-hidden="true">06</span>
+          <h2 id="contact-title">Contact</h2>
+        </header>
+
+        <div class="contact-panel reveal">
+          <div class="contact-main">
+            <p class="contact-lead">Want to talk about a backend or DevOps role, or compare notes on CI/CD? Email is the quickest way to reach me.</p>
+            <p class="contact-email">
+              <a href="mailto:maurya001aman@gmail.com">maurya001aman@gmail.com</a>
+            </p>
+            <button class="copy-btn" type="button" data-copy="maurya001aman@gmail.com">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="8.5" y="8.5" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <span data-copy-label>Copy email</span>
+            </button>
+            <p class="sr-only" role="status" aria-live="polite" data-copy-status></p>
+          </div>
+
+          <ul class="contact-links">
+            <li>
+              <a href="https://www.linkedin.com/in/aman-kumar-3b917a210/" target="_blank" rel="me noopener">
+                <span class="cl-label">LinkedIn</span>
+                <span class="cl-value">in/aman-kumar-3b917a210</span>
+                <span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/001ak" target="_blank" rel="me noopener">
+                <span class="cl-label">GitHub</span>
+                <span class="cl-value">github.com/001ak</span>
+                <span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/Aman_Kumar_Backend_SDE2_Resume.pdf" download>
+                <span class="cl-label">Resume</span>
+                <span class="cl-value">Backend · PDF</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/Aman_Kumar_DevOps_Resume.pdf" download>
+                <span class="cl-label">Resume</span>
+                <span class="cl-value">DevOps · PDF</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> Aman Kumar · Pune, India</p>
+      <p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>
